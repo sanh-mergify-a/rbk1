@@ -2,6 +2,7 @@
 echo start
 
 
+echo OUTSIDER
 echo deploy "$1"
 
 
